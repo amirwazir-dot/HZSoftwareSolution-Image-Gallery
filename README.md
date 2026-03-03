@@ -5,6 +5,9 @@ A responsive image gallery built using HTML, CSS, and JavaScript featuring hover
 This project is a responsive image gallery created using HTML, CSS, and JavaScript.  
 It displays images in a clean flexbox layout with modern UI interactions.
 
+## 🌐 Live Demo
+
+🔗 View Live Website (https://amirwazir-dot.github.io/HZSoftwareSolution-Image-Gallery/)
 ## 🚀 Features
 - Responsive design using media queries
 - Flexbox-based layout
